@@ -362,6 +362,59 @@ img { max-width:100%; }
   .hero .logo{width:130px;height:auto;max-width:130px;max-height:none}
   .hero h1 .beta-pill{display:table;margin:8px 0 0;transform:none}
 }
+
+/* Realistic vector icons (no emoji) + iOS install guide */
+.ico{width:1em;height:1em;display:block;flex:0 0 auto}
+.feature-icon{font-size:22px}
+.feature-icon .ico{width:22px;height:22px}
+.card-symbol{width:64px;height:64px;margin:6px 0 14px;border-radius:16px;background:linear-gradient(135deg,#1b559b,#4c83c3);color:#fff;display:grid;place-items:center;font-size:32px;box-shadow:0 6px 14px rgba(27,85,155,.22)}
+.card-symbol .ico{width:32px;height:32px}
+.btn .btn-ico{width:18px;height:18px}
+.banner-ico{width:36px;height:36px;flex:0 0 36px;border-radius:10px;background:#ffb703;color:#4a3000;display:grid;place-items:center}
+.banner-ico .ico{width:20px;height:20px}
+.beta-banner{align-items:center}
+.shield{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:10px;background:#dfeafa;color:#1b559b}
+.shield .ico{width:24px;height:24px}
+.card-note{display:flex;gap:8px;align-items:flex-start;text-align:left;margin:0 0 14px!important;padding:10px 12px;border-radius:8px;background:#fff8e1;border:1px solid #ffe08a;color:#5a4300!important;font-size:13.5px!important;line-height:1.4;max-width:none!important;width:100%}
+.card-note .note-ico{width:17px;height:17px;margin-top:1px;color:#b07a00}
+.card-note a{color:#7a5200;font-weight:800}
+.install{margin-top:26px;background:#fff;border:1px solid #d5e7f7;border-radius:14px;padding:26px;box-shadow:0 3px 12px rgba(25,93,155,.06);scroll-margin-top:16px}
+.install-head{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.install-ico{width:52px;height:52px;flex:0 0 52px;border-radius:14px;background:linear-gradient(135deg,#1b559b,#4c83c3);color:#fff;display:grid;place-items:center}
+.install-ico .ico{width:28px;height:28px}
+.install h2{margin:0 0 4px;font-size:clamp(20px,2.4vw,26px);color:#145da0}
+.install-head p{margin:0;color:var(--muted);font-size:15px}
+.reminder{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:10px;background:#fff8e1;border:1px solid #ffe08a;border-left:5px solid #ffb703;color:#5a4300;margin-bottom:22px}
+.reminder>.ico{width:24px;height:24px;color:#b07a00;margin-top:2px}
+.reminder strong{display:block;color:#3d2c00;margin-bottom:4px}
+.reminder ul{margin:0;padding-left:18px;font-size:14.5px}
+.reminder li{margin:3px 0}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;counter-reset:s}
+.steps li{display:flex;gap:12px;align-items:flex-start}
+.steps .n{width:30px;height:30px;flex:0 0 30px;border-radius:50%;background:#1b559b;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+.steps li>div>b{display:block;color:#164f96}.steps small b{color:#164f96}
+.steps small{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:2px}
+.steps a{color:#0878dc;font-weight:700}
+.install-foot{display:flex;gap:10px;align-items:flex-start;margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.install-foot .ico{width:18px;height:18px;margin-top:2px;color:#1b559b}
+dialog#ios-dialog{border:0;border-radius:14px;padding:24px;max-width:min(440px,calc(100% - 32px));box-shadow:0 20px 50px rgba(10,40,90,.35);color:var(--ink)}
+dialog#ios-dialog::backdrop{background:rgba(10,30,60,.55)}
+.dlg-head{display:flex;gap:10px;align-items:center;color:#b07a00}
+.dlg-head .ico{width:26px;height:26px}
+.dlg-head h3{margin:0;color:#164f96;font-size:21px}
+#ios-dialog p{margin:12px 0 6px;color:var(--muted)}
+#ios-dialog ul{margin:0 0 18px;padding-left:20px;font-size:15px}
+#ios-dialog li{margin:5px 0}
+.dlg-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.dlg-go{margin-top:0;width:100%;flex:1 1 100%;order:-1;padding:12px 16px}.dlg-actions{justify-content:space-between}
+.dlg-link{color:#0878dc;font-weight:700;font-size:14px}
+.dlg-close{border:1px solid #c5d5e8;background:#fff;color:#164f96;font-weight:700;border-radius:8px;padding:11px 14px;cursor:pointer;font:inherit}
+@media(max-width:850px){.steps{grid-template-columns:1fr}}
+@media(max-width:600px){
+  .install{padding:20px 16px}.install-head{align-items:flex-start}
+  .card-symbol{width:56px;height:56px}.card-symbol .ico{width:28px;height:28px}
+  .dlg-actions{flex-direction:column;align-items:stretch}.dlg-link{text-align:center}
+}
 </style>
 </head>
 <body>
@@ -381,7 +434,7 @@ img { max-width:100%; }
   </div>
 </header>
 <main>
-  <div class="beta-banner" role="note"><div style="font-size:26px;line-height:1">🧪</div><p><strong>NEMSAI is now in Beta Testing.</strong> You can already use it, but some features may change and you may run into bugs. Your feedback helps us improve before the full release.</p></div>
+  <div class="beta-banner" role="note"><div class="banner-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></div><p><strong>NEMSAI is now in Beta Testing.</strong> You can already use it, but some features may change and you may run into bugs. Your feedback helps us improve before the full release.</p></div>
   <section class="intro-grid">
     <div class="intro">
       <h2>Meet NEMSAI</h2>
@@ -390,10 +443,10 @@ img { max-width:100%; }
     <div class="capabilities">
       <h3>Campus reporting made simple</h3>
       <div class="features">
-        <div class="feature"><div class="feature-icon">!</div><div><b>Report campus problems</b><span>Report damaged facilities, maintenance issues, safety concerns, and other campus problems.</span></div></div>
-        <div class="feature"><div class="feature-icon">✎</div><div><b>Share your concerns</b><span>Students and faculty can describe issues that need the university's attention.</span></div></div>
-        <div class="feature"><div class="feature-icon">▧</div><div><b>Include useful details</b><span>Provide the location and a description, and attach a photo when needed.</span></div></div>
-        <div class="feature"><div class="feature-icon">✓</div><div><b>Follow report updates</b><span>Keep track of the progress and status of submitted reports.</span></div></div>
+        <div class="feature"><div class="feature-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div><div><b>Report campus problems</b><span>Report damaged facilities, maintenance issues, safety concerns, and other campus problems.</span></div></div>
+        <div class="feature"><div class="feature-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div><div><b>Share your concerns</b><span>Students and faculty can describe issues that need the university's attention.</span></div></div>
+        <div class="feature"><div class="feature-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></div><div><b>Include useful details</b><span>Provide the location and a description, and attach a photo when needed.</span></div></div>
+        <div class="feature"><div class="feature-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Follow report updates</b><span>Keep track of the progress and status of submitted reports.</span></div></div>
       </div>
     </div>
   </section>
@@ -401,12 +454,69 @@ img { max-width:100%; }
     <div class="choose-content"><h2>Choose your platform</h2><p>Students and faculty can submit campus problems and concerns using the web, Android, or iOS app.</p></div>
   </section>
   <section class="platforms" aria-label="NEMSAI platforms">
-    <article class="card"><div class="card-symbol">◎</div><h3>NEMSAI Web</h3><span class="status beta">Beta Testing</span><p>Submit campus problem reports and concerns from your phone, tablet, or computer.</p><a class="btn" href="https://nemsai.vercel.app/" target="_blank" rel="noopener noreferrer">↗ &nbsp; Open the web app</a></article>
-    <article class="card"><div class="card-symbol">▣</div><h3>NEMSAI Android</h3><span class="status beta">Beta Testing</span><p>Use the Android app to report campus problems and concerns wherever you are on campus.</p><a class="btn" href="https://drive.google.com/drive/folders/12Zt6hmT7DoByEiB06naPXUBZ4R3Y24Gt?usp=sharing" target="_blank" rel="noopener noreferrer">⇩ &nbsp; Download from Google Drive</a></article>
-    <article class="card"><div class="card-symbol"></div><h3>NEMSAI iOS</h3><span class="status beta">Alpha Testing</span><p>Use the iOS app to report campus problems and concerns from your iPhone or iPad.</p><a class="btn" href="https://drive.google.com/drive/folders/154g_lXfdxqAFcle9DqhcNT_VnaTQfY8l?usp=drive_link" target="_blank" rel="noopener noreferrer">⇩ &nbsp; Download from Google Drive</a></article>
+    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>NEMSAI Web</h3><span class="status beta">Beta Testing</span><p>Submit campus problem reports and concerns from your phone, tablet, or computer.</p><a class="btn" href="https://nemsai.vercel.app/" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Open the web app</a></article>
+    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></svg></div><h3>NEMSAI Android</h3><span class="status beta">Beta Testing</span><p>Use the Android app to report campus problems and concerns wherever you are on campus.</p><a class="btn" href="https://drive.google.com/drive/folders/12Zt6hmT7DoByEiB06naPXUBZ4R3Y24Gt?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download from Google Drive</a></article>
+    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 5.5h6"/></svg></div><h3>NEMSAI iOS</h3><span class="status beta">Alpha Testing</span><p>Use the iOS app to report campus problems and concerns from your iPhone or iPad.</p><p class="card-note"><svg class="ico note-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Sideloading required. <a href="#ios-install">See install steps</a> first.</span></p><a class="btn" id="ios-download" href="https://drive.google.com/drive/folders/154g_lXfdxqAFcle9DqhcNT_VnaTQfY8l?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download from Google Drive</a></article>
   </section>
-  <div class="notice"><div class="shield">⬟</div><p>Sign in using either your official NEMSU Google account (<strong>@nemsu.edu.ph</strong>) or your personal Gmail account.<br>Google securely handles the sign-in, so NEMSAI never sees your Google password.</p></div>
+  <section class="install" id="ios-install" aria-labelledby="ios-install-title">
+    <div class="install-head">
+      <div class="install-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 5.5h6"/></svg></div>
+      <div><h2 id="ios-install-title">How to install the iOS app</h2><p>The iOS build is an <b>.ipa</b> file and is not on the App Store yet, so it must be installed with <b>Sideloadly</b> from a computer.</p></div>
+    </div>
+    <div class="reminder" role="note"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><div><strong>Reminders before you start</strong><ul>
+      <li>You need a <b>Windows or Mac computer</b>, a USB cable, and an Apple ID (a spare one is recommended).</li>
+      <li>The download is a <b>.zip</b>. Unzip it first to get <b>nemsai.ipa</b>.</li>
+      <li>With a free Apple ID the app <b>expires after 7 days</b>. Reinstall it with Sideloadly to keep using it.</li>
+      <li>On Windows, install iTunes and iCloud from apple.com, not the Microsoft Store.</li>
+    </ul></div></div>
+    <ol class="steps">
+      <li><span class="n">1</span><div><b>Download Sideloadly</b><small>Get it from <a href="https://sideloadly.io" target="_blank" rel="noopener noreferrer">sideloadly.io</a> and install it on your computer.</small></div></li>
+      <li><span class="n">2</span><div><b>Download and unzip the app</b><small>Download the NEMSAI iOS zip from Google Drive and extract <b>nemsai.ipa</b>.</small></div></li>
+      <li><span class="n">3</span><div><b>Connect your iPhone</b><small>Plug it in with USB, unlock it, and tap <b>Trust</b> on the phone.</small></div></li>
+      <li><span class="n">4</span><div><b>Load the app</b><small>Open Sideloadly, select your iPhone, then drag <b>nemsai.ipa</b> into the window.</small></div></li>
+      <li><span class="n">5</span><div><b>Sign in with your Apple ID</b><small>Enter your Apple ID email, click <b>Start</b>, then enter the password and 2FA code if asked. Wait for "Done".</small></div></li>
+      <li><span class="n">6</span><div><b>Turn on Developer Mode</b><small>On iPhone: Settings &rarr; Privacy &amp; Security &rarr; Developer Mode &rarr; On, then restart. (iOS 16 and later)</small></div></li>
+      <li><span class="n">7</span><div><b>Trust the app</b><small>Settings &rarr; General &rarr; VPN &amp; Device Management &rarr; tap your Apple ID &rarr; <b>Trust</b>.</small></div></li>
+      <li><span class="n">8</span><div><b>Open NEMSAI</b><small>Find NEMSAI on your home screen and sign in with your Google account.</small></div></li>
+    </ol>
+    <p class="install-foot"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Problems? Make sure the cable supports data, the phone is unlocked, and the iTunes/iCloud drivers are installed. If you see "Maximum App IDs reached", wait a few days or use another Apple ID.</span></p>
+  </section>
+  <dialog id="ios-dialog" aria-labelledby="ios-dialog-title">
+    <div class="dlg-head"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><h3 id="ios-dialog-title">Before you download</h3></div>
+    <p>The iOS app can't be installed by tapping the file. Please remember:</p>
+    <ul>
+      <li>Unzip the download to get <b>nemsai.ipa</b>.</li>
+      <li>Install it with <b>Sideloadly</b> on a computer.</li>
+      <li>Turn on <b>Developer Mode</b> and <b>Trust</b> the app on your iPhone.</li>
+      <li>A free Apple ID install lasts <b>7 days</b>.</li>
+    </ul>
+    <div class="dlg-actions">
+      <a class="dlg-link" href="#ios-install" id="dlg-steps">View full steps</a>
+      <a class="btn dlg-go" id="dlg-go" href="https://drive.google.com/drive/folders/154g_lXfdxqAFcle9DqhcNT_VnaTQfY8l?usp=drive_link" target="_blank" rel="noopener noreferrer">Continue to download</a>
+      <button type="button" class="dlg-close" id="dlg-close">Cancel</button>
+    </div>
+  </dialog>
+  <div class="notice"><div class="shield"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><p>Sign in using either your official NEMSU Google account (<strong>@nemsu.edu.ph</strong>) or your personal Gmail account.<br>Google securely handles the sign-in, so NEMSAI never sees your Google password.</p></div>
 </main>
 <footer>North Eastern Mindanao State University, Tandag Main Campus</footer>
+<script>
+(function(){
+  var d=document.getElementById('ios-dialog'),b=document.getElementById('ios-download');
+  if(!d||!b||typeof d.showModal!=='function')return;
+  var seen=false;
+  try{seen=sessionStorage.getItem('nemsai-ios-reminder')==='1'}catch(e){}
+  b.addEventListener('click',function(e){
+    if(seen)return;
+    e.preventDefault();d.showModal();
+  });
+  document.getElementById('dlg-close').addEventListener('click',function(){d.close()});
+  document.getElementById('dlg-steps').addEventListener('click',function(){d.close()});
+  document.getElementById('dlg-go').addEventListener('click',function(){
+    try{sessionStorage.setItem('nemsai-ios-reminder','1')}catch(e){}
+    seen=true;d.close();
+  });
+  d.addEventListener('click',function(e){if(e.target===d)d.close()});
+})();
+</script>
 </body>
 </html>
