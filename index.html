@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEMSAI (Beta) | NEMSU Tandag Main Campus Assistant</title>
-<meta name="description" content="NEMSAI (Beta) - NEMSU Tandag Main Campus Assistant">
+<title>NEMSAI | NEMSU Tandag Main Campus Assistant</title>
+<meta name="description" content="NEMSAI - NEMSU Tandag Main Campus Assistant">
 <meta name="theme-color" content="#164f96">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="NEMSAI (Beta) | NEMSU Tandag Main Campus Assistant">
-<meta property="og:description" content="NEMSAI is now in beta testing. Report campus problems and concerns at NEMSU Tandag.">
+<meta property="og:title" content="NEMSAI | NEMSU Tandag Main Campus Assistant">
+<meta property="og:description" content="NEMSAI is the NEMSU Tandag Main Campus Assistant, providing campus information and a platform for reporting campus problems and concerns.">
 <meta property="og:image" content="nemsai-logo.png">
 <style>
 :root {
@@ -345,22 +345,10 @@ img { max-width:100%; }
 }
 
 
-/* Beta + logo additions */
-.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px max(16px,calc((100% - 1180px)/2));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
-.topbar img{height:44px;width:auto;display:block}
-.topbar .brand{font-weight:900;font-size:20px;color:var(--blue2);letter-spacing:.5px;text-decoration:none}
-.beta-pill{display:inline-block;padding:3px 10px;border-radius:30px;background:#ffb703;color:#4a3000;font-size:12px;font-weight:900;letter-spacing:1px;text-transform:uppercase;vertical-align:middle}
-.topbar .beta-pill{margin-left:auto}
+/* Logo sizing */
 .hero .logo{width:clamp(150px,19vw,240px);height:auto;max-height:240px;filter:drop-shadow(0 8px 18px rgba(0,30,90,.35))}
-.hero h1 .beta-pill{font-size:clamp(12px,1.4vw,16px);margin-left:12px;transform:translateY(-.9em);}
-.beta-banner{display:flex;gap:14px;align-items:flex-start;margin:0 0 24px;padding:16px 20px;border-radius:12px;background:#fff8e1;border:1px solid #ffe08a;border-left:5px solid #ffb703;color:#5a4300}
-.beta-banner strong{color:#3d2c00}
-.beta-banner p{margin:0;font-size:15px}
-.status.beta{background:#fff1c2;color:#6b4a00}
 @media(max-width:600px){
-  .topbar img{height:36px}.topbar .brand{font-size:17px}
   .hero .logo{width:130px;height:auto;max-width:130px;max-height:none}
-  .hero h1 .beta-pill{display:table;margin:8px 0 0;transform:none}
 }
 
 /* Realistic vector icons (no emoji) + iOS install guide */
@@ -370,9 +358,6 @@ img { max-width:100%; }
 .card-symbol{width:64px;height:64px;margin:6px 0 14px;border-radius:16px;background:linear-gradient(135deg,#1b559b,#4c83c3);color:#fff;display:grid;place-items:center;font-size:32px;box-shadow:0 6px 14px rgba(27,85,155,.22)}
 .card-symbol .ico{width:32px;height:32px}
 .btn .btn-ico{width:18px;height:18px}
-.banner-ico{width:36px;height:36px;flex:0 0 36px;border-radius:10px;background:#ffb703;color:#4a3000;display:grid;place-items:center}
-.banner-ico .ico{width:20px;height:20px}
-.beta-banner{align-items:center}
 .shield{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:10px;background:#dfeafa;color:#1b559b}
 .shield .ico{width:24px;height:24px}
 .card-note{display:flex;gap:8px;align-items:flex-start;text-align:left;margin:0 0 14px!important;padding:10px 12px;border-radius:8px;background:#fff8e1;border:1px solid #ffe08a;color:#5a4300!important;font-size:13.5px!important;line-height:1.4;max-width:none!important;width:100%}
@@ -418,23 +403,18 @@ dialog#ios-dialog::backdrop{background:rgba(10,30,60,.55)}
 </style>
 </head>
 <body>
-<!-- <nav class="topbar" aria-label="Site header">
-  <img src="nemsai-logo.png" alt="NEMSAI logo">
-  <a class="brand" href="#top">NEMSAI</a>
-  <span class="beta-pill">Beta Testing</span>
-</nav> -->
+
 <header class="hero" id="top">
   <div class="hero-inner">
     <img class="logo" src="nemsai-logo.png" alt="NEMSAI - Your NEMSU AI Assistant logo" width="240">
     <div class="hero-copy">
-      <h1>NEMSAI<span class="beta-pill">Beta</span></h1>
+      <h1>NEMSAI</h1>
       <p>The NEMSU Tandag Main Campus Assistant</p>
       <span class="hero-tag">Your campus, connected.</span>
     </div>
   </div>
 </header>
 <main>
-  <div class="beta-banner" role="note"><div class="banner-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></svg></div><p><strong>NEMSAI is now in Beta Testing.</strong> You can already use it, but some features may change and you may run into bugs. Your feedback helps us improve before the full release.</p></div>
   <section class="intro-grid">
     <div class="intro">
       <h2>Meet NEMSAI</h2>
@@ -454,9 +434,9 @@ dialog#ios-dialog::backdrop{background:rgba(10,30,60,.55)}
     <div class="choose-content"><h2>Choose your platform</h2><p>Students and faculty can submit campus problems and concerns using the web, Android, or iOS app.</p></div>
   </section>
   <section class="platforms" aria-label="NEMSAI platforms">
-    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>NEMSAI Web</h3><span class="status beta">Beta Testing</span><p>Submit campus problem reports and concerns from your phone, tablet, or computer.</p><a class="btn" href="https://nemsai.vercel.app/" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Open the web app</a></article>
-    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></svg></div><h3>NEMSAI Android</h3><span class="status beta">Beta Testing</span><p>Use the Android app to report campus problems and concerns wherever you are on campus.</p><a class="btn" href="https://drive.google.com/drive/folders/12Zt6hmT7DoByEiB06naPXUBZ4R3Y24Gt?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download from Google Drive</a></article>
-    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 5.5h6"/></svg></div><h3>NEMSAI iOS</h3><span class="status beta">Alpha Testing</span><p>Use the iOS app to report campus problems and concerns from your iPhone or iPad.</p><p class="card-note"><svg class="ico note-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Sideloading required. <a href="#ios-install">See install steps</a> first.</span></p><a class="btn" id="ios-download" href="https://drive.google.com/drive/folders/154g_lXfdxqAFcle9DqhcNT_VnaTQfY8l?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download from Google Drive</a></article>
+    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div><h3>NEMSAI Web</h3><span class="status">Available</span><p>Submit campus problem reports and concerns from your phone, tablet, or computer.</p><a class="btn" href="https://nemsai.vercel.app/" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Open the web app</a></article>
+    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/></svg></div><h3>NEMSAI Android</h3><span class="status">Available</span><p>Use the Android app to report campus problems and concerns wherever you are on campus.</p><a class="btn" href="https://drive.google.com/drive/folders/12Zt6hmT7DoByEiB06naPXUBZ4R3Y24Gt?usp=sharing" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download from Google Drive</a></article>
+    <article class="card"><div class="card-symbol"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 5.5h6"/></svg></div><h3>NEMSAI iOS</h3><span class="status">Alpha Testing</span><p>Use the iOS app to report campus problems and concerns from your iPhone or iPad.</p><p class="card-note"><svg class="ico note-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Sideloading required. <a href="#ios-install">See install steps</a> first.</span></p><a class="btn" id="ios-download" href="https://drive.google.com/drive/folders/154g_lXfdxqAFcle9DqhcNT_VnaTQfY8l?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg class="ico btn-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>Download from Google Drive</a></article>
   </section>
   <section class="install" id="ios-install" aria-labelledby="ios-install-title">
     <div class="install-head">
